@@ -122,7 +122,7 @@ hr {
     border-radius: 50px;
 }
 
-h3:hover,
-span:hover {
+.card-text h3:hover,
+.creator-info span:hover {
     color: hsl(178, 100%, 50%);
 }
